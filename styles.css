@@ -1,2 +1,14 @@
 
 /* Your CSS Code here. */
+nav ul {
+	background: darkcyan;
+	display: flex;
+	padding: 12px;
+	gap: 20px;
+	border-radius: 12px;
+}
+nav ul li, a {
+	text-decoration: none;
+	list-style: none;
+	color: white;
+}
